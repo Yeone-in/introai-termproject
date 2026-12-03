@@ -1,2 +1,2 @@
 # introai-termproject
-인공지능 개론 수업 과제2
+Jun Cheng Brain Tumor Dataset (Figshare, DOI 10.6084/m9.figshare.1512427), CC BY 4.0, 32×32로 축소
